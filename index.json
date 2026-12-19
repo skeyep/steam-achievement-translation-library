@@ -17,6 +17,25 @@
   },
   "entries": [
     {
+      "game_name": "10 Million Pixels 千万像素",
+      "game_id": "4738100",
+      "store_url": "https://store.steampowered.com/app/4738100/",
+      "languages": [
+        "schinese"
+      ],
+      "schema_file": "files/4738100/UserGameStatsSchema_4738100.bin",
+      "file_size_bytes": 5948,
+      "achievement_count": 16,
+      "sha256": "3149b7f2b451a1cd2faf029adb412892189242ba1e40872f7fd83ea25be499de",
+      "contributors": [
+        "skeyep"
+      ],
+      "contributor_id": "skeyep",
+      "submitted_at": "2026-12-19T09:47:03Z",
+      "updated_at": "2026-12-19T09:47:03Z",
+      "status": "current"
+    },
+    {
       "game_name": "77p egg: Eggwife 77 便士蛋：蛋妻",
       "game_id": "1317020",
       "store_url": "https://store.steampowered.com/app/1317020",
@@ -314,6 +333,25 @@
       "updated_at": "2026-07-15T04:09:45Z",
       "status": "current",
       "source_pr": "https://github.com/GaBoron/steam-achievement-translation-library/pull/131"
+    },
+    {
+      "game_name": "Beatblock 节奏方块",
+      "game_id": "3045200",
+      "store_url": "https://store.steampowered.com/app/3045200/",
+      "languages": [
+        "schinese"
+      ],
+      "schema_file": "files/3045200/UserGameStatsSchema_3045200.bin",
+      "file_size_bytes": 16695,
+      "achievement_count": 41,
+      "sha256": "936b57c4b14b2ba57ba0817d8925e7b7000e0e56bebdfbc46f608a57c17a2030",
+      "contributors": [
+        "skeyep"
+      ],
+      "contributor_id": "skeyep",
+      "submitted_at": "2026-12-19T09:47:03Z",
+      "updated_at": "2026-12-19T09:47:03Z",
+      "status": "current"
     },
     {
       "game_name": "Bridge Constructor 桥梁建造师",
@@ -820,6 +858,25 @@
       "updated_at": "2026-07-15T04:13:35Z",
       "status": "current",
       "source_pr": "https://github.com/GaBoron/steam-achievement-translation-library/pull/123"
+    },
+    {
+      "game_name": "Die in the Dungeon 骰死地牢",
+      "game_id": "2026820",
+      "store_url": "https://store.steampowered.com/app/2026820/",
+      "languages": [
+        "schinese"
+      ],
+      "schema_file": "files/2026820/UserGameStatsSchema_2026820.bin",
+      "file_size_bytes": 23417,
+      "achievement_count": 59,
+      "sha256": "0436b24220dc18f6f8238f308c3a804f8aeaa25173e0b11840a5facd071f71de",
+      "contributors": [
+        "skeyep"
+      ],
+      "contributor_id": "skeyep",
+      "submitted_at": "2026-12-19T09:47:03Z",
+      "updated_at": "2026-12-19T09:47:03Z",
+      "status": "current"
     },
     {
       "game_name": "DiRT 3 Complete Edition 尘埃3",
@@ -1592,6 +1649,44 @@
       "source_pr": "https://github.com/GaBoron/steam-achievement-translation-library/pull/182"
     },
     {
+      "game_name": "Magical Blush 魔法腮红",
+      "game_id": "3488640",
+      "store_url": "https://store.steampowered.com/app/3488640/",
+      "languages": [
+        "schinese"
+      ],
+      "schema_file": "files/3488640/UserGameStatsSchema_3488640.bin",
+      "file_size_bytes": 15337,
+      "achievement_count": 21,
+      "sha256": "f6f08d0e7961658996fec8588e0d9de092df789fb83a66ea443b8757a4972bac",
+      "contributors": [
+        "skeyep"
+      ],
+      "contributor_id": "skeyep",
+      "submitted_at": "2026-12-19T09:47:03Z",
+      "updated_at": "2026-12-19T09:47:03Z",
+      "status": "current"
+    },
+    {
+      "game_name": "Maseylia: Echoes of the past 马塞利亚：往昔回响",
+      "game_id": "2938870",
+      "store_url": "https://store.steampowered.com/app/2938870/",
+      "languages": [
+        "schinese"
+      ],
+      "schema_file": "files/2938870/UserGameStatsSchema_2938870.bin",
+      "file_size_bytes": 8194,
+      "achievement_count": 20,
+      "sha256": "691917cd8f7e82e021574b61f10c99f368b654ca3dc3dee6e0769a1100cef94b",
+      "contributors": [
+        "skeyep"
+      ],
+      "contributor_id": "skeyep",
+      "submitted_at": "2026-12-19T09:47:03Z",
+      "updated_at": "2026-12-19T09:47:03Z",
+      "status": "current"
+    },
+    {
       "game_name": "NieR: Automata™ 尼尔：机械纪元",
       "game_id": "524220",
       "store_url": "https://store.steampowered.com/app/524220/NieRAutomata/",
@@ -1905,6 +2000,25 @@
       "source_pr": "https://github.com/GaBoron/steam-achievement-translation-library/pull/144"
     },
     {
+      "game_name": "Songs of Glimmerwick 微光维克之歌",
+      "game_id": "1706510",
+      "store_url": "https://store.steampowered.com/app/1706510/",
+      "languages": [
+        "schinese"
+      ],
+      "schema_file": "files/1706510/UserGameStatsSchema_1706510.bin",
+      "file_size_bytes": 12238,
+      "achievement_count": 34,
+      "sha256": "efe40c743b3874e763306c4d8aef03884b65e6ac891af1b4bf0a3250bf51177b",
+      "contributors": [
+        "skeyep"
+      ],
+      "contributor_id": "skeyep",
+      "submitted_at": "2026-12-19T09:47:03Z",
+      "updated_at": "2026-12-19T09:47:03Z",
+      "status": "current"
+    },
+    {
       "game_name": "Super Robot Wars V 超级机器人大战V",
       "game_id": "1031500",
       "store_url": "https://store.steampowered.com/app/1031500/Super_Robot_Wars_V/",
@@ -2099,6 +2213,25 @@
       "source_pr": "https://github.com/GaBoron/steam-achievement-translation-library/pull/225"
     },
     {
+      "game_name": "The Language of Love 爱之语",
+      "game_id": "1027620",
+      "store_url": "https://store.steampowered.com/app/1027620/",
+      "languages": [
+        "schinese"
+      ],
+      "schema_file": "files/1027620/UserGameStatsSchema_1027620.bin",
+      "file_size_bytes": 4959,
+      "achievement_count": 14,
+      "sha256": "6beadee9a967fd2ba693313f87bbef3b658d8cc579edbe7b34ed14617c8b286f",
+      "contributors": [
+        "skeyep"
+      ],
+      "contributor_id": "skeyep",
+      "submitted_at": "2026-12-19T09:47:03Z",
+      "updated_at": "2026-12-19T09:47:03Z",
+      "status": "current"
+    },
+    {
       "game_name": "The Outer Worlds: Spacer's Choice Edition 天外世界：太空人之选版",
       "game_id": "1920490",
       "store_url": "https://store.steampowered.com/app/1920490/",
@@ -2140,6 +2273,25 @@
       "status": "current",
       "source_pr": "https://github.com/GaBoron/steam-achievement-translation-library/pull/71",
       "file_size_bytes": 69683
+    },
+    {
+      "game_name": "Twofold 双重羁绊",
+      "game_id": "1749770",
+      "store_url": "https://store.steampowered.com/app/1749770/",
+      "languages": [
+        "schinese"
+      ],
+      "schema_file": "files/1749770/UserGameStatsSchema_1749770.bin",
+      "file_size_bytes": 9785,
+      "achievement_count": 25,
+      "sha256": "ee6ca814f1e9b1d9f6d9e97db89f202c75766ca5fd9be7b96131ba895f14be99",
+      "contributors": [
+        "skeyep"
+      ],
+      "contributor_id": "skeyep",
+      "submitted_at": "2026-12-19T09:47:03Z",
+      "updated_at": "2026-12-19T09:47:03Z",
+      "status": "current"
     },
     {
       "game_name": "Warhammer 40,000: Darktide 战锤40K：暗潮",
